@@ -21,17 +21,17 @@ python main.py
                                                     USA
 # Video Downloader (PyQt6)
 
-GUI-приложение для скачивания видео с YouTube и других платформ.
+A GUI application for downloading videos from YouTube and other platforms.
 
-## Используемые технологии
+## Technologies Used
 
-- Python 3.13 — основной язык разработки
-- PyQt6 — графический интерфейс пользователя (GUI)
-- yt-dlp — загрузка видео и аудио с различных платформ
-- requests — HTTP-запросы и работа с сетью
-- Git / GitHub — контроль версий и публикация проекта
+- Python 3.13 — main development language
+- PyQt6 — graphical user interface (GUI)
+- yt-dlp — downloading video and audio from various platforms
+- requests — HTTP requests and network operations
+- Git / GitHub — version control and project publishing
 
-## Установка и запуск
+## Installation and Running
 
 bash
 pip install -r requirements.txt
