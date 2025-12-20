@@ -16,6 +16,7 @@ GUI-приложение для скачивания видео с YouTube и д
 bash
 pip install -r requirements.txt
 python main.py
+<img width="1440" height="870" alt="изображение" src="https://github.com/user-attachments/assets/13bec2fb-0a7e-48a9-8b5f-da1620bfbf02" />
 
                                                     USA
 # Video Downloader (PyQt6)
@@ -35,3 +36,4 @@ GUI-приложение для скачивания видео с YouTube и д
 bash
 pip install -r requirements.txt
 python main.py
+<img width="1440" height="870" alt="изображение" src="https://github.com/user-attachments/assets/d82c9703-f942-4c20-82b0-4343b0fef6d0" />
